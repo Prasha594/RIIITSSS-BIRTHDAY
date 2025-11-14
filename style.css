@@ -1,0 +1,41 @@
+body {
+    background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+    text-align: center;
+    color: #5a005a;
+    font-family: "Comic Sans MS", cursive;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 60px;
+    color: #ff1493;
+    text-shadow: 2px 2px #fff;
+    margin-top: 30px;
+}
+
+h2 {
+    font-size: 35px;
+    color: #c71585;
+}
+
+footer {
+    font-size: 20px;
+    color: #fff;
+    margin-top: 60px;
+}
+
+.confetti {
+    font-size: 30px;
+    animation: float 1.5s infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
+}
+
+#confetti {
+    margin-top: 30px;
+    font-size: 28px;
+}
